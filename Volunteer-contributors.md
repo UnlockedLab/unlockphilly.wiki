@@ -7,3 +7,4 @@
 * Chris Alfano - D3 Station Outage Data Visualization
 * Diana Fanelli-Brennan - UX for initial prototype
 * Liz Wilkerson - Adviser and project vision
+* Sheila Waples - Apartments advisor
