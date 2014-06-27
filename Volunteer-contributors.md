@@ -1,10 +1,10 @@
 * James Tyack - Founder and lead designer/developer
+* Diana Fanelli-Brennan - UX for initial prototype
 * Chris Ivey - Client-side venue mapping
 * Kevin Lee - Server-side venue geocoder
+* Liz Wilkerson - Adviser and project vision
 * Clark Matthews - Adviser and video content expert
 * Jim Smiley - Google transit route planning prototype
 * Dave Walk - Software engineer
-* Chris Alfano - D3 Station Outage Data Visualization
-* Diana Fanelli-Brennan - UX for initial prototype
-* Liz Wilkerson - Adviser and project vision
 * Sheila Waples - Apartments adviser
+* Chris Alfano - D3 Station Outage Data Visualization
