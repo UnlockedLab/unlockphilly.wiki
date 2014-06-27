@@ -2,6 +2,7 @@
 * Diana Fanelli-Brennan - UX for initial prototype
 * Chris Ivey - Client-side venue mapping
 * Kevin Lee - Server-side venue geocoder
+* [John (@josomo)](https://github.com/josomo) - PATCO Elevator data page scraper
 * Liz Wilkerson - Adviser and project vision
 * Clark Matthews - Adviser and video content expert
 * Jim Smiley - Google transit route planning prototype
