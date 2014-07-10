@@ -1,4 +1,4 @@
-* James Tyack - Founder and lead designer/developer
+* [James Tyack](https://twitter.com/jamestyack)- Founder and lead designer/developer
 * Diana Fanelli-Brennan - UX for initial prototype
 * Chris Ivey - Client-side venue mapping
 * Kevin Lee - Server-side venue geocoder
