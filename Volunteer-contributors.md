@@ -1,3 +1,5 @@
+(in chronological order of joining the project)
+
 * [James Tyack](https://twitter.com/jamestyack)- Founder and lead designer/developer
 * Diana Fanelli-Brennan - UX for initial prototype
 * Chris Ivey - Client-side venue mapping
@@ -9,3 +11,4 @@
 * Dave Walk - Software engineer
 * Sheila Waples - Apartments adviser
 * [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
+* [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
