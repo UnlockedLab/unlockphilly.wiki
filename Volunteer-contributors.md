@@ -1,4 +1,4 @@
-(in chronological order of joining the project)
+(in chronological order of joining the project/contribution)
 
 * [James Tyack](https://twitter.com/jamestyack)- Founder and lead designer/developer
 * Diana Fanelli-Brennan - UX for initial prototype
