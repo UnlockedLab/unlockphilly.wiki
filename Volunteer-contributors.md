@@ -8,4 +8,4 @@
 * Jim Smiley - Google transit route planning prototype
 * Dave Walk - Software engineer
 * Sheila Waples - Apartments adviser
-* Chris Alfano - D3 Station Outage Data Visualization
+* [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
