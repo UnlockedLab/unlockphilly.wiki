@@ -12,3 +12,4 @@
 * Sheila Waples - Apartments adviser
 * [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
 * [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
+* [Ather Sharif](https://twitter.com/athersharif) - Subject matter expert, accessibility mapper, front-end coding.
