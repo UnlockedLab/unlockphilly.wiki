@@ -12,6 +12,6 @@
 * Sheila Waples - Apartments adviser
 * [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
 * [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
-* [Peter Downs](https://github.com/peterldowns) - Vagrant image scripting and README improvements.
+* [Peter Downs](https://github.com/peterldowns) - Vagrant image scripting and overall improvements that help new users get acquainted with the project quickly.
 * [Ather Sharif](https://twitter.com/athersharif) - Subject matter expert, accessibility data collection design, front-end coding. Founder of EvoXLabs and Sci Video Blog.
 * [Austin Seraphin](https://twitter.com/AustinSeraphin) - Web accessibility consultant.
