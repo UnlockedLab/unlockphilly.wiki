@@ -1,6 +1,6 @@
 (in chronological order of joining the project/contribution)
 
-* [James Tyack](http://www.tyack.net) - Founder, accessibility advocate and lead developer.
+* [@jamestyack](http://www.tyack.net) - Founder, accessibility advocate and lead developer.
 * Diana Fanelli-Brennan - UX for initial prototype.
 * Chris Ivey - Client-side venue mapping.
 * [Kevin Lee](https://twitter.com/kevlaria) - Server-side venue geocoder.
