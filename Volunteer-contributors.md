@@ -6,11 +6,12 @@
 * Kevin Lee - Server-side venue geocoder
 * [John (@josomo)](https://github.com/josomo) - PATCO Elevator data page scraper
 * Liz Wilkerson - Adviser and project vision
-* Clark Matthews - Adviser and video content expert
-* Jim Smiley - Google transit route planning prototype
+* Clark Matthews - Adviser and video content expert.
+* [Jim Smiley](https://twitter.com/jimRsmiley) - Google transit route planning prototype.
 * [Dave Walk](https://twitter.com/ddw17) - Accessible apartments data scraping.
 * Sheila Waples - Apartments adviser
 * [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
 * [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
 * [Ather Sharif](https://twitter.com/athersharif) - Subject matter expert, accessibility data collection design, front-end coding.
 * [Austin Seraphin](https://twitter.com/AustinSeraphin) - Web accessibility consultant.
+* [LeeAnn Kinney](https://twitter.com/_leekinney) - Google transit route planning prototype.
