@@ -1,11 +1,11 @@
 (in chronological order of joining the project/contribution)
 
-* [James Tyack](https://twitter.com/jamestyack)- Founder and lead designer/developer
-* Diana Fanelli-Brennan - UX for initial prototype
-* Chris Ivey - Client-side venue mapping
-* [Kevin Lee](https://twitter.com/kevlaria) - Server-side venue geocoder
-* [John (@josomo)](https://github.com/josomo) - PATCO Elevator data page scraper
-* Liz Wilkerson - Adviser and project vision
+* [James Tyack](https://twitter.com/jamestyack)- Founder, accessibility advocate and lead developer.
+* Diana Fanelli-Brennan - UX for initial prototype.
+* Chris Ivey - Client-side venue mapping.
+* [Kevin Lee](https://twitter.com/kevlaria) - Server-side venue geocoder.
+* [John (@josomo)](https://github.com/josomo) - PATCO Elevator data page scraper.
+* Liz Wilkerson - Adviser and project vision.
 * Clark Matthews - Adviser and video content expert.
 * [Jim Smiley](https://twitter.com/jimRsmiley) - Google transit route planning prototype.
 * [Dave Walk](https://twitter.com/ddw17) - Accessible apartments data scraping.
