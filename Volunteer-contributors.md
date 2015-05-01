@@ -14,4 +14,3 @@
 * [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
 * [Ather Sharif](https://twitter.com/athersharif) - Subject matter expert, accessibility data collection design, front-end coding.
 * [Austin Seraphin](https://twitter.com/AustinSeraphin) - Web accessibility consultant.
-* [LeeAnn Kinney](https://twitter.com/_leekinney) - Google transit route planning prototype.
