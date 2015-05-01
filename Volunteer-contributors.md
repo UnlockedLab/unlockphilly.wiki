@@ -8,7 +8,7 @@
 * Liz Wilkerson - Adviser and project vision
 * Clark Matthews - Adviser and video content expert
 * Jim Smiley - Google transit route planning prototype
-* Dave Walk - Software engineer
+* [Dave Walk](https://twitter.com/ddw17) - Accessible apartments data scraping.
 * Sheila Waples - Apartments adviser
 * [Chris Alfano](https://twitter.com/themightychris) - D3 Station Outage Data Visualization
 * [Sally Kong](https://twitter.com/kong_sally) - Google transit route planning prototype.
